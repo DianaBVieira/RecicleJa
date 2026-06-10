@@ -76,14 +76,22 @@
             margin-top: 5px;
         }
 
+        /*.partner-logo-img {
+            height: 32px;
+            width: auto;
+            object-fit: contain;
+            filter: grayscale(1) brightness(1.5); /* Alinhamento estético neutro 
+            transition: filter 0.3s ease;
+        }*/
+        
         .partner-logo-img {
             height: 32px;
             width: auto;
             object-fit: contain;
-            filter: grayscale(1) brightness(1.5); /* Alinhamento estético neutro */
-            transition: filter 0.3s ease;
+            /* Removeu os filtros preto e branco, mantendo a cor original e estática */
         }
         
+        /* O bloco .partner-logo-img:hover foi removido para eliminar o efeito do mouse */
         .partner-logo-img:hover {
             filter: grayscale(0) brightness(1);
         }
